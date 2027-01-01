@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20270101-173805-AE89-StagingOptimalLowerBoundsForEpisturmianExponents",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f0514942bd4b0bd015a1c0d9a8f5c887dda3ff406847bc2fa01ee7b41e2a0a1b",
+      "source": {
+        "revision": "2457566bbacbb45c3e65a6af5aeb84df93cd1916",
+        "path": "README.md",
+        "sha256": "f4edde7c7bf664f0ea121bf45ed477b387ffa86f381b9cba668b9f54febf5cd1",
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section 8, Problem 8.5, second sentence, page 46.",
+        "prior_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. No priority is claimed."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $d>2$ let $L(d)$ be the infimum of the finite cycle values specified below. Prove that $L(d)$ is finite and is the optimal lower bound for the Diophantine exponents in this class. Every word in the class must have exponent at least $L(d)$, and for every $\\varepsilon>0$ there must be a word in the class with exponent less than $L(d)+\\varepsilon$.",
+          "title": "Staging test of sharp lower bounds for regular episturmian exponents",
+          "value": "Test the explicit cycle formula on every period and require lower bounds and arbitrarily close examples."
+        },
+        "zh": {
+          "statement": "对每个整数 $d>2$，令 $L(d)$ 为下述有限环值的下确界。证明 $L(d)$ 有限，且为这类词的丢番图指数的最优下界。每个这样的词的指数都至少为 $L(d)$，对每个 $\\varepsilon>0$，这类词中又有指数小于 $L(d)+\\varepsilon$ 的词。",
+          "title": "预发布测试用题｜正则 episturmian 词的最优指数下界",
+          "value": "逐周期核验环值公式，兼顾下界与任意逼近。"
+        }
+      }
+    }
+  }
 }
