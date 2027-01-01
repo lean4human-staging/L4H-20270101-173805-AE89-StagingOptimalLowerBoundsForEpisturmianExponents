@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f0514942bd4b0bd015a1c0d9a8f5c887dda3ff406847bc2fa01ee7b41e2a0a1b",
-      "source": {
-        "revision": "2457566bbacbb45c3e65a6af5aeb84df93cd1916",
-        "path": "README.md",
-        "sha256": "f4edde7c7bf664f0ea121bf45ed477b387ffa86f381b9cba668b9f54febf5cd1",
-        "authors": [
-          "Jarkko Peltomäki"
-        ],
-        "locator": "Section 8, Problem 8.5, second sentence, page 46.",
-        "prior_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. No priority is claimed."
-      },
       "reading": {
         "en": {
           "statement": "For each integer $d>2$ let $L(d)$ be the infimum of the finite cycle values specified below. Prove that $L(d)$ is finite and is the optimal lower bound for the Diophantine exponents in this class. Every word in the class must have exponent at least $L(d)$, and for every $\\varepsilon>0$ there must be a word in the class with exponent less than $L(d)+\\varepsilon$.",
@@ -35,7 +23,43 @@
           "title": "预发布测试用题｜正则 episturmian 词的最优指数下界",
           "value": "逐周期核验环值公式，兼顾下界与任意逼近。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Period two is excluded. The exponent may be infinite. The answer is finite and positive errors include arbitrarily small tolerances.",
+        "correspondence": {
+          "conclusion": "The infimum of the computed cycle scores plus one is finite, bounds every exponent from below and can be approached within every positive error.",
+          "correspondence": "The bound is defined solely from periodic digit and state equations. The lower-bound test still quantifies over all words in the source class.",
+          "definitions": "The initial nonrepeated part followed by at least one period implements the prefix UV to a fractional power. Further letters agree at distance equal to the period.",
+          "hypotheses": "The fixed cyclic order is without loss by renaming letters. Every run has positive length, and the quantifier over N requires infinitely many runs of length at least three.",
+          "reviewer": "site-review-q8qD980mPqP3-QVPCwJHrXGER09dAiv8hw54k1JRQec",
+          "scope": "The second sentence of Problem 8.5 asks for the optimal lower bound for K(d) in every period greater than two. The first sentence concerns a different task.",
+          "source_statement": "The second sentence of Problem 8.5 asks for the optimal lower bound for K(d) in every period greater than two. The first sentence concerns a different task."
+        },
+        "dependencies": "The claims use the order on ENNReal and the frozen finite cycle equations. The independent written note establishes approximation from both sides.",
+        "domains": "The assertion is universal over periods greater than two and over all eligible words. Each positive tolerance can have its own witness.",
+        "evidence": {
+          "audit_sha256": "dba64fb4948e5b90e8813ce70f479538944907011f29739437ae33cea20c8a2d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ab6f79891a91e80d9d31502e0b6f0d556197cc8bd37b343e81fb70fda5285baa"
+        },
+        "nonvacuity": "The family with A equal to three and a single one followed by increasing zero runs gives infinitely many distinct finite cycle values below five.",
+        "preparer": "site-publication-2457566bbacbb45c3e65a6af5aeb84df93cd1916",
+        "reviewer": "site-review-q8qD980mPqP3-QVPCwJHrXGER09dAiv8hw54k1JRQec",
+        "source_sha256": "f4edde7c7bf664f0ea121bf45ed477b387ffa86f381b9cba668b9f54febf5cd1",
+        "target_digest": "f0514942bd4b0bd015a1c0d9a8f5c887dda3ff406847bc2fa01ee7b41e2a0a1b"
+      },
+      "source": {
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Section 8, Problem 8.5, second sentence, page 46.",
+        "path": "README.md",
+        "prior_credit": "Peltomäki posed the question and proved Theorem 5.10 and Proposition 6.1. The subsequent Lean4Human note by Codex (GPT-6) derives the finite cycle formula using those results. No priority is claimed.",
+        "revision": "2457566bbacbb45c3e65a6af5aeb84df93cd1916",
+        "sha256": "f4edde7c7bf664f0ea121bf45ed477b387ffa86f381b9cba668b9f54febf5cd1"
+      },
+      "state": "ready",
+      "target_digest": "f0514942bd4b0bd015a1c0d9a8f5c887dda3ff406847bc2fa01ee7b41e2a0a1b"
     }
   }
 }
